@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+.turbo/
+.cache/
+dist/
+*.log
+.env
+.env.*
+!.env.example
+.bun/
+bun.lock

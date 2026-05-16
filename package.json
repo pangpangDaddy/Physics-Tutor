@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "physics-tutor",
+  "description": "高中物理苏格拉底式 AI 助教 — 基于 opencode agent 框架。",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.3.13",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "test": "bun --cwd packages/physicscode test",
+    "typecheck": "bun --cwd packages/physicscode typecheck",
+    "demo": "bun --cwd packages/physicscode run script/demo.ts",
+    "agent": "bun --cwd packages/physicscode run script/agent.ts"
+  },
+  "license": "MIT"
+}
